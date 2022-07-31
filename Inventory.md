@@ -25,7 +25,7 @@ default mc_inventory = Inventory(name="[mc_inventory_name]", money=500, interest
 (**code-snippets**: `DR_Inventory_AddItemInInventory`)
 
 ```renpy
-$ mc_inventory.addItem("coin", amt=1, max = 100, min = 0)
+$ mc_inventory.addItem("coin", 1, max = 100, min = 0)
 ```
 
 ### Remove an Item in Inventory
@@ -33,7 +33,7 @@ $ mc_inventory.addItem("coin", amt=1, max = 100, min = 0)
 (**code-snippets**: `DR_Inventory_RemoveItemInInventory`)
 
 ```renpy
-$ mc_inventory.dropItem("coin", amt=1, max = 100, min = 0)
+$ mc_inventory.dropItem("coin", 1, max = 100, min = 0)
 ```
 
 ### Deposit Money
